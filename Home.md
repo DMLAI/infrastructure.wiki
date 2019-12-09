@@ -1,4 +1,4 @@
-#Add node to cluster
+# Add node to cluster
 
 
 Edit the .yaml file.
