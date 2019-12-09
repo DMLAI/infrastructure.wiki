@@ -1,6 +1,3 @@
-# Add node to cluster
-
-
 Edit the .yaml file.
 
 Should look something like the one below. Download the most recent .yaml from the repo. You will need to change the highlighted portions to one of the following:
